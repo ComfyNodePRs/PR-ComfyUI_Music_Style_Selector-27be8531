@@ -1,0 +1,226 @@
+# Format: Category | Name | BPM | key tendency | core instruments
+# Lines starting with # are ignored. Restart ComfyUI after editing.
+Pop | Pop | 100-120 BPM | major or minor | polished synths, drum machine, bass, layered vocals, piano
+Pop | Synth-pop | 105-125 BPM | minor | analog synth pads, arpeggiated synth bass, drum machine, gated snares
+Pop | Electropop | 100-128 BPM | minor | glossy synths, punchy kick, sidechained pads, vocal chops
+Pop | Dance-pop | 115-128 BPM | major | four-on-the-floor kick, bright synths, funky bass, claps
+Pop | Indie pop | 100-130 BPM | major | jangly guitars, light synths, soft drums, warm bass
+Pop | Dream pop | 70-110 BPM | major or modal | reverb-soaked guitars, lush synth pads, soft drums, ethereal vocals
+Pop | Art pop | 80-120 BPM | mixed | piano, strings, electronic percussion, unusual textures, layered vocals
+Pop | Chamber pop | 80-120 BPM | major | piano, string quartet, harp, woodwinds, soft drums
+Pop | Power pop | 130-160 BPM | major | crunchy guitars, driving drums, melodic bass, handclaps
+Pop | Bubblegum pop | 115-135 BPM | major | bright synths, handclaps, simple bass, sing-along hooks
+Pop | Teen pop | 95-125 BPM | major or minor | slick synths, finger snaps, programmed drums, stacked vocal harmonies
+Pop | Hyperpop | 140-180 BPM | any | distorted 808 bass, pitched-up vocals, glitchy synths, supersaws
+Pop | K-pop | 100-135 BPM | mixed | punchy drums, synth stabs, bass drops, rap section, vocal harmonies
+Pop | J-pop | 110-170 BPM | major | bright piano, electric guitars, strings, synths, tight drums
+Pop | City pop | 95-115 BPM | major, jazzy 7th chords | slap bass, electric piano, funky guitar, brass, glossy synths
+Pop | Europop | 120-140 BPM | minor | pulsing synth bass, bright lead synth, drum machine, vocal hooks
+Pop | Eurodance | 130-150 BPM | minor | pumping bass, piano stabs, rave synths, sung hook with rap verse
+Pop | Italo disco | 115-130 BPM | minor | arpeggiated synth bass, vocoder, drum machine, bright pads
+Pop | Schlager | 100-130 BPM | major | accordion, acoustic guitar, light synths, steady drums, sing-along chorus
+Pop | Latin pop | 90-110 BPM | minor | nylon guitar, latin percussion, bass, brass accents, synths
+Rock | Rock | 110-140 BPM | major or minor | electric guitars, bass, drums, lead vocal
+Rock | Classic rock | 100-135 BPM | major, blues-based | overdriven guitars, Hammond organ, bass, live drums
+Rock | Hard rock | 110-150 BPM | minor | distorted riffs, powerful drums, bass, high powerful vocals
+Rock | Soft rock | 80-110 BPM | major | clean electric guitar, electric piano, soft drums, strings
+Rock | Indie rock | 110-150 BPM | major | jangly guitars, driving bass, tight drums, lo-fi warmth
+Rock | Alternative rock | 100-140 BPM | minor | dynamic guitars, loud-quiet contrasts, bass, drums
+Rock | Garage rock | 120-160 BPM | blues-based | raw fuzz guitars, simple drums, rough vocals
+Rock | Psychedelic rock | 90-130 BPM | modal | phased guitars, organ, sitar, tape echo, reverb
+Rock | Progressive rock | 80-140 BPM | mixed, odd meters | synthesizers, mellotron, complex guitars, long arrangements
+Rock | Folk rock | 90-130 BPM | major | acoustic and electric guitars, harmonica, bass, drums
+Rock | Southern rock | 100-140 BPM | major, blues-based | slide guitar, twin guitar harmonies, organ, drums
+Rock | Glam rock | 110-140 BPM | major | glittery guitars, stomping drums, handclaps, piano
+Rock | Surf rock | 140-170 BPM | minor | reverb-drenched guitar, tremolo picking, fast drums, bass
+Rock | Rockabilly | 140-190 BPM | major | slap upright bass, twangy guitar, snappy drums
+Rock | Blues rock | 80-130 BPM | minor pentatonic | overdriven guitar, Hammond organ, bass, shuffle drums
+Rock | Funk rock | 95-125 BPM | minor | slap bass, wah guitar, tight drums, horn stabs
+Rock | Math rock | 100-170 BPM | odd meters | clean tapped guitars, angular riffs, complex drums
+Rock | Post-rock | 70-140 BPM | minor | tremolo guitars, delay, swelling crescendos, bass, drums
+Rock | Shoegaze | 90-140 BPM | major or minor | wall of fuzzy guitars, heavy reverb, dreamy vocals, drums
+Rock | Britpop | 110-140 BPM | major | chiming guitars, bass, brisk drums, piano, anthemic chorus
+Rock | Grunge | 90-140 BPM | minor | down-tuned distorted guitars, heavy drums, raw vocals
+Rock | Punk rock | 160-200 BPM | major | power chords, fast drums, shouted vocals, bass
+Rock | Pop punk | 150-190 BPM | major | power-chord guitars, fast drums, catchy gang vocals
+Rock | Post-punk | 110-150 BPM | minor | angular guitar, driving bass, tight drums, cold synths
+Rock | New wave | 110-150 BPM | major or minor | synthesizers, clean guitars, bass, electronic drums
+Rock | Emo | 120-180 BPM | minor | clean and distorted guitars, emotive vocals, dynamic drums
+Rock | Krautrock | 110-140 BPM | modal | motorik drums, repetitive bass, synths, hypnotic guitars
+Rock | Gothic rock | 100-140 BPM | minor | chorus-effect guitar, deep bass, baritone vocal, atmospheric synths
+Metal | Heavy metal | 100-160 BPM | minor | distorted riffs, guitar solos, double kick drums, high vocals
+Metal | Power metal | 150-200 BPM | major or minor | fast double bass drums, melodic guitars, keyboards, soaring vocals
+Metal | Symphonic metal | 100-170 BPM | minor | orchestra, choir, heavy guitars, operatic female vocals
+Metal | Thrash metal | 160-220 BPM | minor | fast palm-muted riffs, double kick, shouted vocals
+Metal | Death metal | 160-240 BPM | minor | down-tuned guitars, blast beats, growled vocals
+Metal | Black metal | 150-220 BPM | minor | tremolo-picked guitars, blast beats, shrieked vocals, cold production
+Metal | Doom metal | 50-80 BPM | minor | slow heavy riffs, down-tuned guitars, deep bass, sparse drums
+Metal | Folk metal | 120-180 BPM | minor or major | distorted guitars, fiddle, flute, folk melodies, gang vocals
+Metal | Progressive metal | 90-180 BPM | minor | complex riffs, odd meters, synths, clean and heavy vocals
+Metal | Industrial metal | 100-140 BPM | minor | mechanical riffs, synths, programmed drums, distorted vocals
+Metal | Metalcore | 120-190 BPM | minor | chugging breakdowns, melodic choruses, screamed and clean vocals
+Metal | Nu metal | 80-120 BPM | minor | down-tuned seven-string guitars, groove drums, DJ scratches, rap-sung vocals
+Electronic | House | 118-128 BPM | minor | four-on-the-floor kick, offbeat hi-hats, piano stabs, bass
+Electronic | Deep house | 118-124 BPM | minor 7th chords | warm sub bass, soft pads, electric piano, shuffled hats
+Electronic | Tech house | 124-128 BPM | minor | rolling bassline, percussive loops, minimal vocal chops
+Electronic | Progressive house | 120-128 BPM | minor | long builds, evolving pads, plucks, melodic lead
+Electronic | Electro house | 126-132 BPM | minor | distorted saw bass, big synth leads, claps, risers
+Electronic | Future house | 124-128 BPM | minor | metallic bass, pitched vocal chops, bright stabs
+Electronic | Tropical house | 100-115 BPM | major | marimba, steel drum, plucks, soft kick, airy vocals
+Electronic | Trance | 130-145 BPM | minor | arpeggiated synths, supersaw lead, rolling bass, risers
+Electronic | Uplifting trance | 132-140 BPM | minor | supersaws, piano, euphoric breakdown, pads, driving kick
+Electronic | Progressive trance | 125-136 BPM | minor | evolving pads, rolling bassline, subtle leads, long builds
+Electronic | Psytrance | 138-150 BPM | minor | rolling psychedelic bass, acid squelches, hypnotic leads
+Electronic | Eurotrance | 135-145 BPM | minor | melodic synth hooks, pumping kick, pluck arpeggios, vocal samples
+Electronic | Techno | 125-140 BPM | minor | pounding kick, hypnotic synth sequences, hi-hats, rumble bass
+Electronic | Minimal techno | 120-130 BPM | minor or modal | sparse clicks, subtle bass, micro-variations, percussion
+Electronic | Acid techno | 130-145 BPM | minor | squelchy acid bassline, pounding kick, hi-hats
+Electronic | Hard techno | 145-165 BPM | minor | distorted kick, rave stabs, rumbling bass
+Electronic | Hardstyle | 150-160 BPM | minor | reverse-bass kick, screeches, euphoric lead
+Electronic | Happy hardcore | 160-180 BPM | major | fast kick, piano rave stabs, high-pitched vocals
+Electronic | Drum and bass | 168-180 BPM | minor | breakbeat drums, deep sub bass, reese bass, atmospheric pads
+Electronic | Liquid drum and bass | 170-176 BPM | minor | rolling breaks, warm bass, soulful vocals, piano
+Electronic | Jungle | 160-175 BPM | minor | chopped amen breaks, deep sub bass, ragga vocal samples
+Electronic | Dubstep | 138-142 BPM | minor | half-time drums, wobble bass, sub bass, risers
+Electronic | Future bass | 130-160 BPM | major | supersaw chords, pitched vocal chops, trap-style drums
+Electronic | Breakbeat | 120-140 BPM | minor | chopped breaks, bass, synth stabs
+Electronic | Big beat | 110-130 BPM | minor | heavy breakbeats, distorted bass, funky samples, acid lines
+Electronic | UK garage | 130-140 BPM | minor | two-step drums, shuffled hi-hats, pitched vocals, sub bass
+Electronic | Electro | 120-135 BPM | minor | 808 drum machine, vocoder, robotic synth bass
+Electronic | Electroclash | 120-140 BPM | minor | raw synths, drum machine, deadpan vocals
+Electronic | Dance-punk | 120-150 BPM | minor | angular guitars, disco bass, tight drums, synths
+Electronic | Synthwave | 80-120 BPM | minor | retro analog synths, gated reverb drums, arpeggios, pulsing bass
+Electronic | Retrowave | 90-125 BPM | minor | neon synth leads, gated snares, arpeggiated bass, warm pads
+Electronic | Darksynth | 100-130 BPM | minor | heavy saw bass, aggressive arpeggios, distorted drums, dark pads
+Electronic | Vaporwave | 60-90 BPM | major 7th chords | slowed-down samples, soft synths, reverb, smooth jazz sax
+Electronic | Chillwave | 80-110 BPM | major | washed-out synths, tape saturation, soft drums, hazy vocals
+Electronic | Future funk | 110-130 BPM | major | sampled disco loops, sidechain compression, slap bass
+Electronic | Trip hop | 70-100 BPM | minor | slow breakbeat, vinyl crackle, deep bass, strings, moody vocals
+Electronic | IDM | 80-170 BPM | any | complex programmed beats, glitchy textures, evolving synths
+Electronic | Glitch | 90-140 BPM | any | stuttering edits, digital clicks, fragmented rhythms
+Electronic | Industrial | 100-140 BPM | minor | metallic percussion, distorted synths, noise textures
+Electronic | EBM | 110-135 BPM | minor | sequenced bass, hard electronic drums, shouted vocals
+Electronic | Darkwave | 90-130 BPM | minor | chorus-effect synths, deep bass, drum machine, gloomy vocals
+Electronic | Ambient | beatless or 40-90 BPM | modal or major | evolving pads, drones, soft textures, long reverbs
+Electronic | Dark ambient | beatless | minor | low drones, distant metallic textures, eerie atmospheres
+Electronic | Downtempo | 80-110 BPM | any | soft beats, warm synths, bass, subtle samples
+Electronic | Chillout | 90-115 BPM | major | soft pads, mellow beats, acoustic guitar, airy vocals
+Electronic | Lounge | 90-115 BPM | major 7th chords | vibraphone, soft jazz guitar, light drums, upright bass
+Electronic | Nu-disco | 115-125 BPM | major | funky bass, disco strings, filtered synths, four-on-the-floor kick
+Electronic | Disco | 110-126 BPM | major or minor | four-on-the-floor kick, strings, funky guitar, octave bass, hi-hat
+Electronic | Funk | 95-125 BPM | dominant 7th chords | slap bass, wah guitar, tight drums, horn section
+Hip Hop | Hip hop | 80-100 BPM | minor | boom bap drums, sampled loops, deep bass, rap vocals
+Hip Hop | Old school hip hop | 90-110 BPM | minor | drum machine, scratching, funky samples, bass
+Hip Hop | Boom bap | 85-95 BPM | minor | dusty drum breaks, sampled jazz loops, deep bass
+Hip Hop | Trap | 130-170 BPM | minor | 808 bass, rolling hi-hats, dark pads, snare rolls
+Hip Hop | Drill | 138-145 BPM | minor | sliding 808s, skittering hi-hats, dark piano, menacing melodies
+Hip Hop | Cloud rap | 65-90 BPM | minor | hazy pads, soft 808s, airy samples, mumbled vocals
+Hip Hop | Lo-fi hip hop | 70-90 BPM | minor 7th chords | dusty drums, jazzy piano, vinyl crackle, mellow bass
+Hip Hop | Conscious hip hop | 80-95 BPM | minor or major | live-sounding drums, soulful samples, warm bass
+Hip Hop | G-funk | 90-100 BPM | minor | whining synth lead, deep bass, talkbox, laid-back drums
+Hip Hop | Phonk | 130-160 BPM | minor | cowbell, distorted 808s, memphis vocal samples
+Hip Hop | Grime | 138-142 BPM | minor | sparse aggressive synths, heavy sub bass, rapid MC vocals
+R&B & Soul | R&B | 60-100 BPM | minor or major | smooth bass, soft drums, electric piano, lush vocal harmonies
+R&B & Soul | Contemporary R&B | 65-95 BPM | minor | sub bass, sparse drums, airy pads, smooth vocals
+R&B & Soul | Neo-soul | 70-100 BPM | extended jazzy chords | Rhodes piano, warm bass, laid-back drums, soulful vocals
+R&B & Soul | Soul | 70-120 BPM | major | brass section, organ, bass, gospel-style backing vocals
+R&B & Soul | Motown soul | 100-130 BPM | major | tambourine, driving bass, horns, strings, call-and-response vocals
+R&B & Soul | New jack swing | 100-115 BPM | minor | swing-beat drum machine, synth stabs, slick vocals
+R&B & Soul | Gospel | 70-130 BPM | major | Hammond organ, choir, piano, handclaps, powerful lead vocals
+R&B & Soul | Doo-wop | 60-100 BPM | major | tight vocal harmonies, soft guitar, upright bass, light percussion
+R&B & Soul | Rock and roll | 140-180 BPM | major | boogie piano, twangy guitar, slap bass, driving drums
+Jazz | Jazz | 80-200 BPM | seventh and extended chords | upright bass, piano, brushed drums, saxophone, trumpet
+Jazz | Smooth jazz | 80-110 BPM | major 7th chords | saxophone, electric piano, clean guitar, soft drums
+Jazz | Bebop | 180-280 BPM | dominant and altered chords | fast saxophone, trumpet, walking bass, ride cymbal, piano
+Jazz | Cool jazz | 80-140 BPM | major 7th chords | muted trumpet, soft saxophone, piano, brushed drums
+Jazz | Swing | 120-180 BPM | major | brass section, clarinet, walking bass, swing drums
+Jazz | Big band | 120-200 BPM | major | saxophone section, trumpets, trombones, piano, upright bass
+Jazz | Jazz fusion | 90-160 BPM | mixed | electric guitar, electric bass, synths, complex drums
+Jazz | Acid jazz | 95-120 BPM | dominant 7th chords | funky bass, Rhodes, horns, hip-hop drums
+Jazz | Vocal jazz | 60-140 BPM | major or minor | piano trio, upright bass, brushed drums, expressive vocal
+Jazz | Gypsy jazz | 120-200 BPM | minor | acoustic guitars with fast rhythm, violin, upright bass
+Jazz | Latin jazz | 100-200 BPM | minor | congas, piano montuno, brass, upright bass
+Jazz | Bossa nova | 120-140 BPM | major 7th chords | nylon guitar, soft percussion, light drums, breathy vocals
+Jazz | Ragtime | 80-130 BPM | major | syncopated solo piano, stride left hand
+Blues | Blues | 60-120 BPM | dominant 7th chords | electric guitar, harmonica, bass, shuffle drums, piano
+Blues | Delta blues | 60-100 BPM | dominant 7th chords | slide acoustic guitar, stomping foot, raw vocals
+Blues | Chicago blues | 80-130 BPM | dominant 7th chords | electric guitar, harmonica, piano, bass, shuffle drums
+Blues | Boogie-woogie | 120-190 BPM | major, blues form | driving piano left hand, upbeat shuffle drums, bass
+Folk & Country | Folk | 80-130 BPM | major | acoustic guitar, banjo, fiddle, upright bass, warm vocals
+Folk & Country | Indie folk | 80-130 BPM | major | fingerpicked guitar, soft harmonies, mandolin, light percussion
+Folk & Country | Celtic folk | 90-140 BPM | modal | fiddle, tin whistle, bodhran, acoustic guitar, accordion
+Folk & Country | Americana | 80-125 BPM | major | acoustic guitar, pedal steel, fiddle, bass, brushed drums
+Folk & Country | Country | 90-140 BPM | major | acoustic guitar, steel guitar, fiddle, bass, drums
+Folk & Country | Country pop | 90-130 BPM | major | acoustic and electric guitars, polished drums, banjo, bright synths
+Folk & Country | Outlaw country | 90-130 BPM | major or minor | twangy electric guitar, pedal steel, bass, rough vocals
+Folk & Country | Honky-tonk | 100-160 BPM | major | honky-tonk piano, twangy guitar, steel guitar, upright bass
+Folk & Country | Bluegrass | 110-170 BPM | major | banjo, fiddle, mandolin, upright bass, tight harmonies
+Folk & Country | Western | 80-130 BPM | minor | twangy reverb guitar, harmonica, whistling, acoustic strumming
+Folk & Country | Singer-songwriter | 60-110 BPM | major or minor | acoustic guitar or piano, intimate vocal, light strings
+Folk & Country | Acoustic ballad | 55-80 BPM | major | fingerpicked guitar, soft piano, light strings, intimate vocal
+Folk & Country | Power ballad | 60-85 BPM | major | piano, clean-to-distorted guitar, powerful drums, soaring vocals
+Folk & Country | Sea shanty | 80-120 BPM | major or modal | male gang vocals, accordion, stomping rhythm, fiddle
+Folk & Country | Polka | 110-130 BPM | major | accordion, tuba, clarinet, brass, bouncy drums
+Folk & Country | Alpine folk | 80-130 BPM | major | zither, accordion, yodel vocals, clarinet, acoustic guitar
+Folk & Country | Beer hall oompah | 110-130 BPM | major | tuba, brass band, accordion, snare drum, sing-along chorus
+Classical & Score | Classical | 40-160 BPM | major or minor | orchestra, strings, woodwinds, brass, timpani
+Classical & Score | Baroque | 60-140 BPM | major or minor | harpsichord, strings, continuo, oboe, trumpet
+Classical & Score | Romantic orchestral | 50-140 BPM | major or minor | sweeping strings, french horns, harp, woodwinds, timpani
+Classical & Score | Chamber music | 60-130 BPM | major or minor | string quartet, piano, clarinet, flute
+Classical & Score | String quartet | 60-140 BPM | major or minor | two violins, viola, cello
+Classical & Score | Solo piano | 50-120 BPM | any | expressive acoustic grand piano, soft pedal, dynamic range
+Classical & Score | Opera | 50-140 BPM | major or minor | full orchestra, operatic soprano or tenor, choir
+Classical & Score | Choral | 50-100 BPM | major or modal | SATB choir, organ or strings, large reverb
+Classical & Score | Gregorian chant | 60-90 BPM | modal | unaccompanied male voices, monophonic, church reverb
+Classical & Score | Neoclassical | 50-100 BPM | minor | piano, solo cello, soft strings, felt textures
+Classical & Score | Minimalist | 80-140 BPM | modal | repeating piano or marimba patterns, slow harmonic change
+Classical & Score | Film score | 60-130 BPM | any | orchestra, choir, synths, thematic melodies
+Classical & Score | Cinematic orchestral | 70-130 BPM | minor | full strings, brass, huge percussion, choir, dramatic builds
+Classical & Score | Epic trailer music | 80-140 BPM | minor | massive drums, brass hits, choir, risers, cinematic impacts
+Classical & Score | Fantasy orchestral | 70-130 BPM | major or modal | harp, flute, strings, horns, choir
+Classical & Score | Horror score | 40-100 BPM | minor or atonal | dissonant strings, sparse piano, drones, sudden stingers
+Classical & Score | Video game soundtrack | 90-160 BPM | major or minor | synths, orchestra, chiptune elements, driving drums
+Classical & Score | Chiptune | 120-180 BPM | major or minor | square waves, triangle bass, noise drums, fast arpeggios
+Classical & Score | Musical theatre | 80-140 BPM | major | orchestra pit, piano, brass, strings, big vocal numbers
+Classical & Score | Cabaret | 80-130 BPM | minor or major | piano, clarinet, brass, brushed drums, theatrical vocals
+Classical & Score | Vaudeville | 100-140 BPM | major | tack piano, banjo, brass, tuba, bouncy rhythm
+Easy Listening | Easy listening | 80-110 BPM | major | soft strings, light piano, brushed drums, gentle guitar
+Easy Listening | Exotica | 80-120 BPM | major | vibraphone, bongos, flute, marimba, bird-call effects
+Latin & World | Reggae | 70-90 BPM | major | offbeat guitar skank, deep bassline, one-drop drums, organ
+Latin & World | Dub | 60-90 BPM | minor | heavy echo and reverb, deep bass, stripped-back drums, delay effects
+Latin & World | Ska | 140-180 BPM | major | upstroke guitars, horn section, walking bass, fast drums
+Latin & World | Dancehall | 85-105 BPM | minor | digital riddim, deep bass, sparse drums, toasting vocals
+Latin & World | Soca | 120-160 BPM | major | steel pan, brass, driving drums, bass, energetic chants
+Latin & World | Calypso | 100-130 BPM | major | steel pan, acoustic guitar, bass, light percussion
+Latin & World | Reggaeton | 88-100 BPM | minor | dembow rhythm, deep bass, synth stabs, rap-sung vocals
+Latin & World | Salsa | 160-220 BPM | minor | congas, timbales, piano montuno, brass section, bass
+Latin & World | Bachata | 120-140 BPM | minor | clean arpeggiated guitar, bongos, guira, bass, romantic vocals
+Latin & World | Cumbia | 80-100 BPM | minor | accordion or synth lead, guiro, drums, bass, percussion
+Latin & World | Merengue | 120-160 BPM | major | fast accordion, tambora, guira, saxophone, bass
+Latin & World | Tango | 60-130 BPM | minor | bandoneon, violin, piano, upright bass, dramatic phrasing
+Latin & World | Flamenco | 80-180 BPM | Phrygian mode | flamenco guitar, palmas handclaps, cajon, passionate vocal
+Latin & World | Samba | 90-110 BPM | major | surdo, tamborim, cavaquinho, acoustic guitar, percussion
+Latin & World | Mariachi | 100-160 BPM | major | trumpets, violins, guitarron, vihuela, strong vocals
+Latin & World | Afrobeats | 100-120 BPM | minor or major | syncopated percussion, deep bass, bright guitar, vocal hooks
+Latin & World | Afropop | 100-125 BPM | major | highlife guitars, talking drum, bass, synths, harmonies
+Latin & World | Highlife | 100-120 BPM | major | interlocking guitars, horns, bass, congas
+Latin & World | Bollywood | 90-140 BPM | modal or major | tabla, sitar, strings, dholak, dramatic vocals
+Latin & World | Arabic pop | 90-120 BPM | maqam-based | oud, darbuka, strings, synths, ornamented vocals
+Latin & World | Klezmer | 90-160 BPM | minor | clarinet, violin, accordion, tuba, tambourine
+Latin & World | Balkan brass | 120-200 BPM | minor | brass band, tapan drum, fast rhythms, clarinet, odd meters
+Latin & World | Irish folk | 90-140 BPM | modal | fiddle, tin whistle, bodhran, banjo, accordion
+Latin & World | Fado | 60-100 BPM | minor | Portuguese guitar, classical guitar, mournful vocal
+Latin & World | French chanson | 60-120 BPM | minor or major | accordion, piano, light strings, theatrical vocal
+Latin & World | Enka | 60-90 BPM | pentatonic minor | shamisen, strings, orchestral backing, dramatic vibrato vocals
+Ambient & New Age | New age | 50-90 BPM | major or modal | soft synth pads, piano, flute, nature sounds
+Ambient & New Age | Meditation music | beatless or 40-70 BPM | major or modal | singing bowls, drones, soft pads, gentle bells
+Ambient & New Age | Space music | beatless | modal | evolving synth pads, cosmic textures, long reverbs
+Ambient & New Age | Drone | beatless | modal | sustained tones, slow harmonic shifts, low frequencies
+Ambient & New Age | Relaxing piano | 50-80 BPM | major | soft felt piano, light reverb, gentle dynamics
+Ambient & New Age | Lullaby | 50-75 BPM | major | music box, soft piano, gentle strings, whispered vocal
+Ambient & New Age | Children's song | 100-130 BPM | major | ukulele, xylophone, simple drums, handclaps, playful vocals
+Seasonal & Occasion | Christmas | 80-130 BPM | major | sleigh bells, glockenspiel, strings, choir, warm piano
+Seasonal & Occasion | Holiday jazz | 80-130 BPM | major | piano trio, brushed drums, upright bass, muted trumpet, sleigh bells
+Seasonal & Occasion | Marching band | 100-130 BPM | major | snare drums, bass drums, brass, cymbals, piccolo
+Seasonal & Occasion | Fanfare | 80-130 BPM | major | trumpets, french horns, timpani, snare rolls
+Seasonal & Occasion | Waltz | 90-180 BPM | major or minor | 3/4 time, strings, piano, accordion, woodwinds
