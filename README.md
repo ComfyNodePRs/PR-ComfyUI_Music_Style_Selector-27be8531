@@ -50,6 +50,9 @@ custom_nodes/ComfyUI_Music_Style_Selector/
 | `genre_line` (output) | `<prefix><Name> \| <BPM> \| <key> \| <instruments>` followed by a line break. Empty string for `Auto`. |
 | `genre_name` (output) | Only the style name, e.g. `Uplifting trance`. Empty string for `Auto`. |
 
+<img width="1249" height="572" alt="grafik" src="https://github.com/user-attachments/assets/cea91d08-1f76-4e15-980b-de28e9e93a62" />
+<img width="935" height="504" alt="grafik" src="https://github.com/user-attachments/assets/5b2da438-7725-4faa-bb9e-350469d51fb3" />
+
 ### Typical use
 
 Append `genre_line` to your prompt with a string concatenate node. A simple example is an LLM-based prompt enhancer for music generation:
